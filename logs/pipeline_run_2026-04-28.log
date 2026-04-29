@@ -1,0 +1,36 @@
+2026-04-28 20:22:47,735 | INFO | =======================================================
+2026-04-28 20:22:47,735 | INFO | PIPELINE START
+2026-04-28 20:22:47,735 | INFO | Report Date: 2026-04-28
+2026-04-28 20:22:47,735 | INFO | Data Range:  2023-01-01 to 2024-12-31
+2026-04-28 20:22:47,735 | INFO | =======================================================
+2026-04-28 20:22:47,735 | INFO | STEP 1: Data Ingestion
+2026-04-28 20:22:48,238 | INFO | Ingested: Federal Funds Rate (%) -- 24 records
+2026-04-28 20:22:48,361 | INFO | Ingested: Consumer Price Index -- 24 records
+2026-04-28 20:22:48,462 | INFO | Ingested: Unemployment Rate (%) -- 24 records
+2026-04-28 20:22:48,960 | INFO | Ingested: Total Consumer Credit ($M) -- 24 records
+2026-04-28 20:22:49,265 | INFO | Ingested: CC Delinquency Rate (%) -- 8 records
+2026-04-28 20:22:49,573 | INFO | Ingested: CC Interest Rate (%) -- 24 records
+2026-04-28 20:22:49,579 | INFO | Merged dataset: 24 rows x 7 columns
+2026-04-28 20:22:49,580 | INFO | STEP 2: Data Validation
+2026-04-28 20:22:49,580 | INFO | Validated: Federal Funds Rate (%) -- no missing values
+2026-04-28 20:22:49,581 | INFO | Validated: Consumer Price Index -- no missing values
+2026-04-28 20:22:49,581 | INFO | Validated: Unemployment Rate (%) -- no missing values
+2026-04-28 20:22:49,581 | INFO | Validated: Total Consumer Credit ($M) -- no missing values
+2026-04-28 20:22:49,582 | WARNING | WARNING: CC Delinquency Rate (%) has 16 missing values
+2026-04-28 20:22:49,582 | WARNING | WARNING: CC Interest Rate (%) has 16 missing values
+2026-04-28 20:22:49,582 | WARNING | Validation completed with 2 warning(s)
+2026-04-28 20:22:49,582 | INFO | STEP 3: Metrics Calculation
+2026-04-28 20:22:49,585 | INFO | Normal: Federal Funds Rate (%) MoM change within threshold
+2026-04-28 20:22:49,587 | WARNING | FLAGGED: Consumer Price Index MoM change +1.076 exceeds threshold 0.5
+2026-04-28 20:22:49,588 | INFO | Normal: Unemployment Rate (%) MoM change within threshold
+2026-04-28 20:22:49,590 | WARNING | FLAGGED: Total Consumer Credit ($M) MoM change -118184.240 exceeds threshold 1.0
+2026-04-28 20:22:49,592 | INFO | Normal: CC Delinquency Rate (%) MoM change within threshold
+2026-04-28 20:22:49,594 | INFO | Normal: CC Interest Rate (%) MoM change within threshold
+2026-04-28 20:22:49,594 | INFO | Metrics complete -- 2 indicator(s) flagged
+2026-04-28 20:22:49,596 | INFO | STEP 4: Report Generation
+2026-04-28 20:22:49,672 | INFO | Report saved: C:\Datasets and Portfolios\FinTech_Analytics\financial-report-pipeline\output\Financial_Indicators_Report_2026-04-28.xlsx
+2026-04-28 20:22:49,672 | INFO | =======================================================
+2026-04-28 20:22:49,672 | INFO | PIPELINE COMPLETE
+2026-04-28 20:22:49,672 | INFO | Output: C:\Datasets and Portfolios\FinTech_Analytics\financial-report-pipeline\output\Financial_Indicators_Report_2026-04-28.xlsx
+2026-04-28 20:22:49,673 | INFO | Log:    C:\Datasets and Portfolios\FinTech_Analytics\financial-report-pipeline\logs\pipeline_run_2026-04-28.log
+2026-04-28 20:22:49,673 | INFO | =======================================================
